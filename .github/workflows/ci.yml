@@ -44,6 +44,7 @@ jobs:
               with:
                 # this is show where the file has .
                 # # Testing frontend CI workflow
+                # Trigger CI after enabling GitHub Actions
                 context: ./frontend
                 push: true
                 tags: ${{ vars.DOCKERHUB_USERNAME }}/devboard-frontend:latest
